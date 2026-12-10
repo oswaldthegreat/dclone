@@ -616,8 +616,8 @@ export const ProfileScreen: React.FC<ProfileScreenProps> = ({ onBack, onLogout, 
           <ProfileRow 
             testId="profile-link-poa"
             title="Proof of address"
-            subtitle="Document required"
-            subtitleColor="#ca8a04"
+            subtitle="Verified"
+            subtitleColor="#16a34a"
             isLast={true}
             icon={
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="24" height="24" role="img" fill="currentColor">
